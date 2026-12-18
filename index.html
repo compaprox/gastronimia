@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores del Ecuador</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-ecuador">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                Sabores del Ecuador 🇪🇨
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PORTADA -->
+    <header class="portada">
+        <div class="container text-center">
+            <img src="img/logo.png" alt="Logo Sabores del Ecuador" class="logo mb-3">
+            <h1>Descubre los sabores del Ecuador</h1>
+            <p>
+                Un recorrido por nuestra cultura a través de sus
+                deliciosos platos típicos.
+            </p>
+            <a href="#platos" class="btn btn-warning btn-lg">
+                Explorar platos
+            </a>
+        </div>
+    </header>
+
+    <!-- INTRODUCCIÓN -->
+    <section class="container introduccion text-center">
+        <h2>La riqueza de nuestra gastronomía</h2>
+        <p>
+            Ecuador es un país lleno de tradiciones, sabores y diversidad.
+            Cada región posee una gastronomía única que representa su
+            historia, cultura y productos naturales. Desde la Costa hasta
+            la Sierra, la Amazonía y Galápagos, nuestros platos típicos
+            forman parte de nuestra identidad.
+        </p>
+    </section>
+
+    <!-- PLATOS TÍPICOS -->
+    <section class="container pb-5" id="platos">
+        <h2 class="text-center titulo-seccion">
+            Nuestros platos típicos
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- ENCEBOLLADO -->
+            <div class="col-md-4">
+                <div class="card plato-card h-100">
+                    <img src="img/encebollado.jpg"
+                        class="card-img-top" alt="Encebollado">
+                    <div class="card-body">
+                        <h5 class="card-title">Encebollado</h5>
+                        <p class="card-text">
+                            Plato tradicional de la Costa ecuatoriana,
+                            preparado con pescado, yuca, cebolla y cilantro.
+                        </p>
+                        <span class="badge bg-success">Costa</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HORNADO -->
+            <div class="col-md-4">
+                <div class="card plato-card h-100">
+                    <img src="img/hornado.jpg"
+                        class="card-img-top" alt="Hornado">
+                    <div class="card-body">
+                        <h5 class="card-title">Hornado</h5>
+                        <p class="card-text">
+                            Cerdo horneado tradicionalmente, acompañado
+                            de mote, tortillas y agrio.
+                        </p>
+                        <span class="badge bg-warning text-dark">Sierra</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CEVICHE -->
+            <div class="col-md-4">
+                <div class="card plato-card h-100">
+                    <img src="img/ceviche.jpg"
+                        class="card-img-top" alt="Ceviche">
+                    <div class="card-body">
+                        <h5 class="card-title">Ceviche ecuatoriano</h5>
+                        <p class="card-text">
+                            Preparación fresca de mariscos con limón,
+                            tomate, cebolla y cilantro.
+                        </p>
+                        <span class="badge bg-success">Costa</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LLAPINGACHOS -->
+            <div class="col-md-4">
+                <div class="card plato-card h-100">
+                    <img src="img/llapingacho.jpg"
+                        class="card-img-top" alt="Llapingachos">
+                    <div class="card-body">
+                        <h5 class="card-title">Llapingachos</h5>
+                        <p class="card-text">
+                            Tortillas de papa rellenas de queso,
+                            acompañadas de chorizo, huevo y ensalada.
+                        </p>
+                        <span class="badge bg-warning text-dark">Sierra</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAITO -->
+            <div class="col-md-4">
+                <div class="card plato-card h-100">
+                    <img src="img/maito.jpg"
+                        class="card-img-top" alt="Maito">
+                    <div class="card-body">
+                        <h5 class="card-title">Maito</h5>
+                        <p class="card-text">
+                            Preparación amazónica de pescado envuelto
+                            en hojas y cocinado al fuego.
+                        </p>
+                        <span class="badge bg-info text-dark">Amazonía</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ENCOCADO -->
+            <div class="col-md-4">
+                <div class="card plato-card h-100">
+                    <img src="img/encocao.jpg"
+                        class="card-img-top" alt="Encocado">
+                    <div class="card-body">
+                        <h5 class="card-title">Encocado de pescado</h5>
+                        <p class="card-text">
+                            Plato costeño elaborado con pescado
+                            cocinado en una deliciosa salsa de coco.
+                        </p>
+                        <span class="badge bg-success">Costa</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer-ecuador text-center">
+        <p class="mb-0">
+            © 2026 Sabores del Ecuador | Cultura y tradición gastronómica
+        </p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript propio -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

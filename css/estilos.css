@@ -1,0 +1,155 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+}
+
+/* Navegación */
+.navbar-ecuador {
+    background-color: #173f35;
+}
+
+/* Portada */
+.portada {
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 120px 20px;
+}
+
+.portada h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.portada p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+/* Introducción */
+.introduccion {
+    padding: 60px 20px;
+}
+
+.introduccion h2,
+.titulo-seccion {
+    color: #173f35;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.introduccion p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Tarjetas */
+.plato-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.plato-card:hover {
+    transform: translateY(-7px);
+}
+
+.plato-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.plato-card h5 {
+    color: #173f35;
+    font-weight: bold;
+}
+
+/* Pie de página */
+.footer-ecuador {
+    background-color: #173f35;
+    color: white;
+    padding: 25px;
+}
+
+
+/* PÁGINA DE CONTACTO */
+
+.contacto-portada {
+    background-color: #e9f0e9;
+    color: #173f35;
+    padding: 55px 20px;
+}
+
+.contacto-portada h1 {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.contacto-portada p {
+    font-size: 18px;
+}
+
+/* CONTENEDOR DEL FORMULARIO */
+
+.formulario-seccion {
+    padding-top: 50px;
+    padding-bottom: 60px;
+}
+
+.formulario-contenedor {
+    background-color: white;
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.formulario-contenedor h2 {
+    color: #173f35;
+    font-weight: bold;
+}
+
+.form-control {
+    padding: 11px;
+    border-radius: 8px;
+}
+
+.form-check {
+    margin-bottom: 8px;
+}
+
+.form-check-input:checked {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.btn-enviar {
+    background-color: #173f35;
+    color: white;
+    padding: 11px 25px;
+    border-radius: 8px;
+}
+
+.btn-enviar:hover {
+    background-color: #24634f;
+    color: white;
+}
+
+/* ERRORES DEL FORMULARIO */
+
+.campo-error {
+    border: 2px solid #dc3545 !important;
+}
+
+.error-texto {
+    color: #dc3545;
+    font-size: 13px;
+}
